@@ -1,27 +1,18 @@
-# Neha Umashankar — Data Analytics Portfolio
+# Neha Umashankar — Data Analyst Portfolio
 
-A responsive, single-page portfolio website built with plain HTML, CSS and JavaScript. No framework or build step is required.
+A clean, responsive professional portfolio built with HTML, CSS and vanilla JavaScript.
 
-## Preview locally
-1. Download or clone this repository.
-2. Open `index.html` in a browser.
+## Files
+- `index.html` — portfolio content
+- `styles.css` — responsive layout and typography
+- `script.js` — mobile navigation
+- `assets/NehaUmashankar_Resume.pdf` — downloadable résumé
 
 ## Publish with GitHub Pages
-1. Create a public GitHub repository (for example, `nehaumashankar.github.io`).
-2. Upload the contents of this folder to the repository root.
-3. In GitHub, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select `main` and `/ (root)`, then save.
-6. GitHub will publish the site at `https://nehaumashankar.github.io/` (for the special username repository).
+Upload the contents of this folder to the root of `nehaumashankar.github.io`. Keep `index.html`, `styles.css`, `script.js`, this README and the `assets` folder at the repository root. Then open **Settings → Pages** and configure GitHub Pages to publish the `main` branch from `/ (root)`, if that option is available. If your repository only offers GitHub Actions, select the Pages workflow option instead.
 
-## Personalise before publishing
-- Confirm that the résumé PDF in `assets/` is the latest version you want public.
-- Add links to public project repositories, dashboards or notebooks when you have them. Do not publish client-confidential data, screenshots, source files or internal metrics.
-- If you want to add a headshot, use a professional image you are comfortable making public; the layout currently works without one.
-- Review all dates and claims against your final résumé before publishing.
-
-## Project notes
-The portfolio uses illustrative dashboard graphics rather than fabricated client screenshots. Project descriptions and metrics are based on the résumé provided. Add project-specific GitHub links only when the corresponding code or analysis is actually available in a public repository.
+## Before publishing
+Review the dates and descriptions against your latest résumé. The metrics shown are from the résumé supplied for this portfolio. No confidential client data or internal screenshots are included. Add public project repository links when those projects are available online.
 
 ## Contact
 - Email: nehaumashankar1@gmail.com
